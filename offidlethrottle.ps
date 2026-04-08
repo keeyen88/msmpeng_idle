@@ -1,0 +1,11 @@
+to check
+Get-MpPreference | Select-Object ScanAvgCPULoadFactor, DisableCpuThrottleOnIdleScans
+
+
+PS C:\WINDOWS\system32> (Get-MpPreference).DisableCpuThrottleOnIdleScans
+
+SET to False
+PS C:\WINDOWS\system32> Set-MpPreference -DisableCpuThrottleOnIdleScans $False
+
+Set to 25 percent 
+Set-MpPreference -ScanAvgCPULoadFactor 25
